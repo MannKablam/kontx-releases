@@ -14,10 +14,10 @@
 </head>
 <body>
 <h1>Privacy Policy</h1>
-<p class="dim">kntx (Android app, package <code>com.mannkablam.kntx</code>) · developer: MannKablam / עמנואל · last updated 2026-11-06</p>
+<p class="dim">kntx (Android app, package <code>com.mannkablam.kntx</code>) · developer: MannKablam / עמנואל · last updated 2026-11-27</p>
 
 <h2>The short version</h2>
-<p><strong>kntx collects no data. None leaves your device.</strong> There are no
+<p><strong>kntx collects no data and sends none of it anywhere.</strong> There are no
 accounts, no analytics, no advertising, no tracking, and no servers — the app
 has nothing to send your information to. The version distributed on Google
 Play requests <strong>no internet permission at all</strong>, so it is
@@ -25,11 +25,12 @@ technically incapable of transmitting anything.</p>
 
 <h2>Data access, collection, use, and sharing</h2>
 <p>Everything you enter into kntx — names, phone numbers, emails, addresses,
-photos, cards, notes, scan counts — is stored only in the app's private
-storage on your own device. It is used solely to render your cards and the QR
-codes / NFC payloads / contact files you deliberately share with people in
-front of you. Nothing is collected by, transmitted to, or shared with the
-developer or any third party.</p>
+photos, cards, notes, scan counts, and the scan log (what you showed and
+when, including any time and place a quick action carried) — is stored only
+in the app's private storage on your own device. It is used solely to render
+your cards and the QR codes, NFC payloads, messages and files you deliberately
+show, send or share. Nothing is collected by, transmitted to, or shared with
+the developer or any third party.</p>
 
 <h2>Permissions the app uses, and why</h2>
 <ul>
@@ -38,8 +39,18 @@ developer or any third party.</p>
       are user-initiated and the data stays on your device.</li>
   <li><strong>NFC:</strong> to broadcast your card to a phone you tap,
       only while you have explicitly switched broadcasting on.</li>
+  <li><strong>Location (precise and approximate):</strong> only when you tap
+      <em>Use my location</em>, or show a quick action that uses your
+      current spot (for example, a rendezvous point). It is read on the
+      device and written into the QR code you choose to show, into the
+      quick action itself if you tapped <em>Use my location</em>, and, if
+      the scan log is on, into the log on your phone. kntx never sends it
+      anywhere on its own: it leaves your phone only when you show, send or
+      share a plan, add it to another app, or export a backup yourself. It
+      is never read in the background.</li>
   <li><strong>Notifications:</strong> local reminders only (scan milestones,
-      one yearly news note). Nothing is pushed from a server.</li>
+      one yearly news note, and on the GitHub build, update alerts). Nothing
+      is pushed from a server.</li>
   <li><strong>Photos:</strong> chosen through Android's system photo picker,
       which requires no media permission; picked images are copied into the
       app's private storage.</li>
@@ -47,12 +58,17 @@ developer or any third party.</p>
 <p>The build distributed outside Google Play (GitHub) additionally uses the
 internet for exactly one user-visible purpose: checking GitHub for app
 updates. That request fetches release metadata only and carries no personal
-data or identifiers beyond a normal web request.</p>
+data or identifiers beyond a normal web request. You can turn the nightly
+check off in the app's Privacy settings.</p>
 
 <h2>Retention and deletion</h2>
 <p>Your data is retained only on your device, only for as long as you keep
-it. Deleting a card, clearing the app's storage, or uninstalling the app
-erases everything — there is no copy anywhere else to delete. Backup files
+it. Deleting a card erases the card, its quick actions and its images; its
+scan counts stay in your totals, and its entries in the scan log stay until you
+delete them, burn the log, or they age out (you choose how long they are kept).
+Turning the scan log off stops new entries; entries already in it stay the same
+way. Clearing the app's storage or uninstalling the app erases everything kntx
+holds; kntx keeps no copy anywhere else. Backup files
 are created only when you export one, are stored where you choose, and are
 yours to keep or delete.</p>
 
