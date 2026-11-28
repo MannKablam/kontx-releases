@@ -14,7 +14,7 @@
 </head>
 <body>
 <h1>Privacy Policy</h1>
-<p class="dim">kntx (Android app, package <code>com.mannkablam.kntx</code>) · developer: MannKablam / עמנואל · last updated 2026-11-27</p>
+<p class="dim">kntx (Android app, package <code>com.mannkablam.kntx</code>) · developer: MannKablam / עמנואל · last updated 2026-11-28</p>
 
 <h2>The short version</h2>
 <p><strong>kntx collects no data and sends none of it anywhere.</strong> There are no
@@ -25,8 +25,9 @@ technically incapable of transmitting anything.</p>
 
 <h2>Data access, collection, use, and sharing</h2>
 <p>Everything you enter into kntx — names, phone numbers, emails, addresses,
-photos, cards, notes, scan counts, and the scan log (what you showed and
-when, including any time and place a quick action carried) — is stored only
+photos, cards, notes, scan counts, the scan log (what you showed and
+when, including any time and place a quick action carried), and any QR codes
+you choose to save — is stored only
 in the app's private storage on your own device. It is used solely to render
 your cards and the QR codes, NFC payloads, messages and files you deliberately
 show, send or share. Nothing is collected by, transmitted to, or shared with
@@ -52,8 +53,10 @@ the developer or any third party.</p>
       one yearly news note, and on the GitHub build, update alerts). Nothing
       is pushed from a server.</li>
   <li><strong>Photos:</strong> chosen through Android's system photo picker,
-      which requires no media permission; picked images are copied into the
-      app's private storage.</li>
+      which requires no media permission; images picked for a card are copied
+      into the app's private storage. An image you pick or share to kntx to
+      read a QR code is read on the device and never kept or copied; only
+      the text of a code you choose to save is kept.</li>
 </ul>
 <p>The build distributed outside Google Play (GitHub) additionally uses the
 internet for exactly one user-visible purpose: checking GitHub for app
@@ -63,14 +66,22 @@ check off in the app's Privacy settings.</p>
 
 <h2>Retention and deletion</h2>
 <p>Your data is retained only on your device, only for as long as you keep
-it. Deleting a card erases the card, its quick actions and its images; its
-scan counts stay in your totals, and its entries in the scan log stay until you
+it. A card you delete is kept on your device for 5 minutes so you can bring
+it back; after that it can't be brought back, and the card, its quick actions
+and its images are erased (if the phone was asleep, or kntx was force-stopped
+or closed by the phone's battery saver, this can wait until kntx next runs).
+You can erase it at once instead. Restoring a backup keeps a
+copy of the data it replaced on your device for 5 minutes so you can undo the
+restore, then erases that copy the same way; you can erase it at once too.
+Saved QR codes stay until you delete them or restore a backup that
+replaces them. A deleted card's scan counts stay
+in your totals, and its entries in the scan log stay until you
 delete them, burn the log, or they age out (you choose how long they are kept).
 Turning the scan log off stops new entries; entries already in it stay the same
 way. Clearing the app's storage or uninstalling the app erases everything kntx
-holds; kntx keeps no copy anywhere else. Backup files
-are created only when you export one, are stored where you choose, and are
-yours to keep or delete.</p>
+holds; kntx keeps no copy anywhere else. Apart from the 5-minute copy a
+restore keeps, backup files are created only when you export one, are stored
+where you choose, and are yours to keep or delete.</p>
 
 <h2>Security</h2>
 <p>Data is held in the app's private, sandboxed storage, which Android
